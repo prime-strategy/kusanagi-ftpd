@@ -7,9 +7,9 @@ docker run kusanagi-ftpd
 ```
 
 ## Versions(tags)
-- 1.0.14-r4
+- 1.0.14-r5
 
 ## Image Content
-- Alpine Linux:3.24.4
+- Alpine Linux:3.25.0
 - vsftpd: 3.0.5-r3
 
